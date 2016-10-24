@@ -8,3 +8,6 @@
 5. https://github.com/fmfn/BayesianOptimization
 6. [A Tutorial on Bayesian Optimization of Expensive Cost Functions, with Application to Active User Modeling and Hierarchical Reinforcement Learning](https://arxiv.org/abs/1012.2599)
 7. [Gaussian Processes for Machine Learning](http://www.gaussianprocess.org/gpml/chapters/RW.pdf)
+
+Courses:
+[Gaussian process from UBC](http://www.cs.ubc.ca/~nando/540-2013/lectures/l6.pdf)
